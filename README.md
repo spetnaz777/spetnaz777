@@ -12,6 +12,22 @@ I build software for problems I run into: staying focused, managing customer enq
 | **Nordy** | A habit and focus app with RPG-style progression and optional iOS Screen Time controls. Built with Expo, TypeScript, and native Swift. | [App Store](https://apps.apple.com/ca/app/nordy/id6805612729) |
 | **ARKA** | A public web project for my AI and automation work. | [GitHub repository](https://github.com/spetnaz777/ARKA-2-) |
 | **Royal Caspian Cleaning** | A service-business website that gives customers a clear way to explore services and request a quote. | [Live website](https://royalcaspiancleaning.com/) |
+| **Royal Caspian Automation** | An n8n workflow suite for email follow-ups, AI-assisted inbox handling, bounce processing, weekly reports, and error alerts. | [Case study](#royal-caspian-automation) |
+| **Royal Caspian CRM** | An internal web app with user sign-in, built for day-to-day customer relationship management. | [Case study](#royal-caspian-crm) |
+
+## Royal Caspian Automation
+
+**My role:** Designed, built, and documented the n8n workflows.
+
+I broke the email lifecycle into separate workflows for outbound email, inbox routing and AI-assisted replies, follow-ups, and bounce handling. Weekly reports and error alerts make it easier to see what ran and investigate what failed without reviewing every message manually.
+
+I kept prior workflow versions and wrote re-import instructions so that future changes are easier to review and workflows can be restored without rebuilding them from scratch.
+
+## Royal Caspian CRM
+
+**My role:** Built the internal CRM and implemented user accounts and sign-in.
+
+The CRM gives the business a dedicated place to manage customer relationships. It is in active use, so this write-up describes the work without linking to the production app or showing real customer records.
 
 ## Experience beyond the portfolio
 
